@@ -1,6 +1,6 @@
 This utility assists to code review with TFS pull requests.
 
-First, you need to open solution from git controller folder. Current TFS will be taken from .git/config file (remote "origin").
+First, you need to open a solution from git controller folder. Current TFS will be taken from `.git/config` file (remote "origin").
 
 # Author mode
 There are active pull requests in TFS:
@@ -30,7 +30,7 @@ Thread context menu give capabilities to set thread status, reply on it, etc:
 # Reviewer mode
 
 In pull request list open context menu of relevant PR. You can view changes in pull request and diffs on files in it.
-Select source to and press "Create thread" to start conversation about subject:
+Select source you want to discuss and press "Create thread" to start conversation about subject:
 
 ![Thread create](https://github.com/Yustos/PullRequestExt/blob/master/doc/ThreadCreate.png)
 
