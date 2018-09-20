@@ -27,3 +27,13 @@ Thread context menu give capabilities to set thread status, reply on it, etc:
 
 ![Thread menu](https://github.com/Yustos/PullRequestExt/blob/master/doc/PRThreadMenu.png)
 
+# Reviewer mode
+
+In pull request list open context menu of relevant PR. You can view changes in pull request and diffs on files in it.
+Select source to and press "Create thread" to start conversation about subject:
+
+![Thread create](https://github.com/Yustos/PullRequestExt/blob/master/doc/ThreadCreate.png)
+
+Enter your question, then press ok. New PR thread will be created in TFS. You can continue to talk in Visual Studio or TFS:
+
+![Thread create](https://github.com/Yustos/PullRequestExt/blob/master/doc/ThreadConversation.png)
